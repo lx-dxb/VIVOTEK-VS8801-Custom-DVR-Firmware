@@ -75,13 +75,13 @@ The VS8801 is a standard-definition analog PAL/NTSC composite video encoder (PAL
 ![Configuration](screenshots/config.png)
 
 ### Motion detection
-![Motion detection](screenshots/motion.png)
+![Motion detection](screenshots/Motion.png)
 
 ### Playback
-![Playback](screenshots/playback.png)
+![Playback](screenshots/Playback.png)
 
 ### Storage and automatic recording
-![Storage](screenshots/storage.png)
+![Storage](screenshots/Storage.png)
 
 ### SHA-256
 
